@@ -290,8 +290,9 @@ h6 {
 }
 
 .header .logo img {
-  max-height: 36px;
-  margin-right: 8px;
+  max-height: 50px;
+  max-width: 50px;
+  margin-right: 12px;
 }
 
 .header .logo h1 {
@@ -376,7 +377,7 @@ h6 {
 
   .navmenu a,
   .navmenu a:focus {
-    color: var(--nav-color);
+    color: #000;
     font-size: 15px;
     padding: 0 2px;
     font-family: var(--nav-font);
@@ -507,7 +508,7 @@ h6 {
     background-color: var(--nav-mobile-background-color);
     border: 1px solid color-mix(in srgb, var(--default-color), transparent 90%);
     box-shadow: none;
-    overflow-y: auto;
+    /* overflow-y: auto; */
     transition: 0.3s;
     z-index: 9998;
   }
@@ -988,7 +989,6 @@ section,
   border-radius: 4px;
   font-size: 14px;
   max-height: calc((100vh - 200px) / 3);
-  overflow-y: auto; 
 }
 
 
